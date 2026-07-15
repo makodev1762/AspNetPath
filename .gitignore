@@ -1,0 +1,10 @@
+# Carpetas de compilación e intermediarios de .NET
+bin/
+obj/
+
+# Archivos de configuración local de VS Code
+.vscode/
+
+# Archivos temporales o de usuario del sistema
+*.user
+*.suo
