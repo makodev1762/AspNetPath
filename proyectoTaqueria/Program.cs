@@ -1,33 +1,10 @@
-﻿string [] pedidos = ["Tacos de Pastor", "Gringa", "Tacos de Suadero", "Tacos de Bistec", "Horchata"];
-int totalAcumulado = 0;
-int precio = 0;
-foreach (string pedido in pedidos)
+﻿string [] productos = ["Taco al pastor", "Taco de suadero", "Taco de bistec", "Gringa", "Horchata"];
+int [] precios = [20, 20, 15, 30, 25];
+int total = 0;
+for (int i = 0; i < productos.Length; i++)
 {
-    if (pedido == "Tacos de Pastor")
-    {
-        precio = 15;
-        Console.WriteLine($"El precio de {pedido} es de {precio} pesos.");
-        totalAcumulado += precio;
-    }
-    else if (pedido == "Gringa") {
-        precio = 45;
-        Console.WriteLine($"El precio de {pedido} es de {precio} pesos.");
-        totalAcumulado += precio;
-    }
-    else if (pedido == "Tacos de Suadero") {
-        precio = 15;
-        Console.WriteLine($"El precio de {pedido} es de {precio} pesos.");
-        totalAcumulado += precio;
-    }
-    else if (pedido == "Tacos de Bistec") {
-        precio = 15;
-        Console.WriteLine($"El precio de {pedido} es de {precio} pesos.");
-        totalAcumulado += precio;
-    }
-    else if (pedido == "Horchata") {
-        precio = 20;
-        Console.WriteLine($"El precio de {pedido} es de {precio} pesos.");
-        totalAcumulado += precio;
-    }
+    Console.WriteLine($"Producto: {productos[i]} - Precio: {precios[i]}");
+    total += precios[i];
 }
- Console.WriteLine($"El total es {totalAcumulado} pesos mexicanos");
+
+Console.WriteLine($"El costo total es: {total}");
